@@ -24,6 +24,173 @@
         </button>
     </div>
 
+   
+    <header>
+        <h1>Book store Dashboard</h1>
+    </header>
+    <h2>Dashboard Overview</h2>
+    <p>Welcome to Admin Dashboard</p>
+
+    <!---------------------------------------Overview------------------------------------->
+    <section class="Overview">
+        <div>
+            <h3>Total books</h3>
+            <p>5</p>
+        </div>
+        <div>
+            <h3>Total users</h3>
+            <p>4</p>
+        </div>
+        <div>
+            <h3>Total orders</h3>
+            <p>2</p>
+        </div>
+
+     <!------------------------------------informations----------------------------------->   
+    </section class="informations">
+    <table>
+        <tr>
+          <th>ID</th>
+          <th>Book</th>
+          <th>Author</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Actions</th>
+        </tr>
+
+        <tr>
+            <td>2067</td>
+            <td>The hobbit</td>
+            <td>J.R.R Tolkien</td>
+            <td>Novels</td>
+            <td>200 EGP</td>
+            <td>5</td>
+            <td>
+                <button>Delete</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>1257</td>    
+            <td>Treasure Island</td>
+            <td>Robert Louis Stevenson</td>
+            <td>Novels</td>
+            <td>450 EGP</td>
+            <td>6</td>
+            <td>
+                <button>Delete</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>6990</td>    
+            <td>Count of Monte Cristo</td>
+            <td>Alexandre Dumas</td>
+            <td>Novels</td>
+            <td>360 EGP</td>
+            <td>2</td>
+            <td>
+                <button>Delete</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>5468</td>    
+            <td>The adventures of Sherlock Holmes</td>
+            <td>Arthur Conan Doyle</td>
+            <td>Novels</td>
+            <td>550 EGP</td>
+            <td>8</td>
+            <td>
+                <button>Delete</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>8327</td>    
+            <td>Frankenstien</td>
+            <td>Mary Shelley</td>
+            <td>Novels</td>
+            <td>375 EGP</td>
+            <td>4</td>
+            <td>
+                <button class="delete" onclick="deleteBook(this)">Delete</button>
+                <!--class عشان css , onclick  عشان js -->
+            </td>
+        </tr>
+    </table>
+
+      <!----------------------------------Add books---------------------------------------->  
+    <section class="add">
+        <h2>Add New Book</h2>
+        <form>
+            <label for="id">ID</label><br>
+            <input type="number" id="id" name="id" required><br><br>
+            <label for="title">Book Title</label><br>
+            <input type="text" id="title" name="title" required><br><br>
+            <label for="name">Author</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="category">Category</label><br> 
+            <input type="text" id="category" name="category" required><br><br>
+            <label for="price">Price</label><br>
+            <input type="number" id="price" name="price" required><br><br>
+            <label for="Quantity">Quantity</label><br>
+            <input type="number" id="Quantity" name="Quantity" required><br><br>
+            <button type="submit">Add book</button>
+        </form>
+    </section>
+
+    <!--------------------------------Manage Users---------------------------------------->
+    <section class="manage">
+        <h2>Manage Users</h2>
+        <table>
+            <tr>
+                <th>User ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Actions</th>
+            </tr>
+            
+            <tr>
+                <td>56</td>
+                <td>Mohamed Hassan</td>
+                <td>mohamed@gmail.com</td>
+                <td>
+                    <button class="delete" onclick="deleteUser(this)">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>68</td>
+                <td>Sara Ahmed</td>
+                <td>sara@gmail.com</td>
+                <td>
+                    <button class="delete" onclick="deleteUser(this)">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>39</td>
+                <td>Saja Hassan</td>
+                <td>saja@gmail.com</td>
+                <td>
+                    <button class="delete" onclick="deleteUser(this)">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>89</td>
+                <td>Malak Sayed</td>
+                <td>malak@gmail.com</td>
+                <td>
+                    <button class="delete" onclick="deleteUser(this)">Delete</button>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+
     <script src="index.js"></script>
 </body>
 
