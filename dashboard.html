@@ -5,50 +5,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="dashboars.css">
     <title>Book Store</title>
 </head>
 
 <body>
-    <div class="navbar" id="navbar">
-        <h1>Readora</h1>
-        <nav class="bar" id="bar">
-            <a href="index.html">Home</a>
-            <a href="shop.html">Shop</a>
-            <a href="dashboard.html">Dashboard</a>
+ <div class="navbar" id="navbar">
+        <nav>
+                 <div class="container">
+            <div class="logo"><img src="images/logo.png" alt="raedora" width="200px " height="90"></div>
+            <div class="links">  
+                 <a href="index.html">Home</a>
+                 <a href="shop.html">Shop</a>
+                 <a href="index.css">Dashboard</a>
+                 </div>
+            </div>
+
         </nav>
     </div>
-
-    <div class="scroldashboard">
-        <button>
-            <a href="dashboard.html">^</a>
-        </button>
-    </div>
-
    
     <header>
-        <h1>Book store Dashboard</h1>
+        <h1>Readora Dashboard .</h1>
     </header>
-    <h2>Dashboard Overview</h2>
-    <p>Welcome to Admin Dashboard</p>
+    <p1>Welcome to Admin Dashboard !</p1>
 
     <!---------------------------------------Overview------------------------------------->
-    <section class="Overview">
-        <div>
+    <div class="container">
+        <div class="cards">
             <h3>Total books</h3>
             <p>5</p>
         </div>
-        <div>
+        <div class="cards">
             <h3>Total users</h3>
             <p>4</p>
         </div>
-        <div>
+        <div class="cards">
             <h3>Total orders</h3>
             <p>2</p>
         </div>
+        </div>
 
-     <!------------------------------------informations----------------------------------->   
-    </section class="informations">
-    <table>
+    
+        <!------------------------------------informations----------------------------------->   
+    <section>
+        <div class="book-container">
+    <table class="book-table">
+        <head>
         <tr>
           <th>ID</th>
           <th>Book</th>
@@ -58,7 +60,9 @@
           <th>Quantity</th>
           <th>Actions</th>
         </tr>
+        </head>
 
+        <tbody>
         <tr>
             <td>2067</td>
             <td>The hobbit</td>
@@ -67,7 +71,7 @@
             <td>200 EGP</td>
             <td>5</td>
             <td>
-                <button>Delete</button>
+                <button class="delete-btn">Delete</button>
             </td>
         </tr>
 
@@ -79,7 +83,7 @@
             <td>450 EGP</td>
             <td>6</td>
             <td>
-                <button>Delete</button>
+                <button class="delete-btn">Delete</button>
             </td>
         </tr>
 
@@ -91,7 +95,7 @@
             <td>360 EGP</td>
             <td>2</td>
             <td>
-                <button>Delete</button>
+                <button class="delete-btn">Delete</button>
             </td>
         </tr>
 
@@ -103,7 +107,7 @@
             <td>550 EGP</td>
             <td>8</td>
             <td>
-                <button>Delete</button>
+                <button class="delete-btn">Delete</button>
             </td>
         </tr>
 
@@ -115,30 +119,51 @@
             <td>375 EGP</td>
             <td>4</td>
             <td>
-                <button class="delete" onclick="deleteBook(this)">Delete</button>
+                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
                 <!--class عشان css , onclick  عشان js -->
             </td>
         </tr>
+        </tbody>
+    </div>
     </table>
-
+</section>
       <!----------------------------------Add books---------------------------------------->  
     <section class="add">
+        <div class="add-book-container">
         <h2>Add New Book</h2>
-        <form>
-            <label for="id">ID</label><br>
-            <input type="number" id="id" name="id" required><br><br>
-            <label for="title">Book Title</label><br>
-            <input type="text" id="title" name="title" required><br><br>
-            <label for="name">Author</label><br>
-            <input type="text" id="name" name="name" required><br><br>
-            <label for="category">Category</label><br> 
-            <input type="text" id="category" name="category" required><br><br>
-            <label for="price">Price</label><br>
-            <input type="number" id="price" name="price" required><br><br>
-            <label for="Quantity">Quantity</label><br>
-            <input type="number" id="Quantity" name="Quantity" required><br><br>
-            <button type="submit">Add book</button>
+        <form class="add-book-form">
+            <div class="form-group">
+                <label for="id">ID</label><br>
+                <input type="number" id="id" name="id" required><br><br>
+            </div>
+
+            <div class="form-group">
+                <label for="title">Book Title</label><br>
+                <input type="text" id="title" name="title" required><br><br>
+            </div>
+
+            <div class="form-group">
+                <label for="name">Author</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+            </div>
+
+             <div class="form-group">
+                 <label for="category">Category</label><br> 
+                 <input type="text" id="category" name="category" required><br><br>
+            </div>
+
+            <div class="form-group">
+                <label for="price">Price</label><br>
+                <input type="number" id="price" name="price" required><br><br>
+            </div>
+   
+            <div class="form-group">
+               <label for="Quantity">Quantity</label><br>
+               <input type="number" id="Quantity" name="Quantity" required><br><br>
+            </div>
+            <button type="submit" class="add-book-btn">Add book</button>
         </form>
+        </div>
     </section>
 
     <!--------------------------------Manage Users---------------------------------------->
@@ -189,6 +214,14 @@
             </tr>
         </table>
     </section>
+
+        <div class="scroldashboard">
+        <button>
+            <a href="dashboard.html">^</a>
+        </button>
+    </div>
+
+
 
 
     <script src="index.js"></script>
