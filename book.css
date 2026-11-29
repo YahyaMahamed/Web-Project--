@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;}
+    body{
+        margin: 0;
+        padding: 0;
+        background-color: rgb(173, 160, 144);
+    }
+    .navbar{
+        width: 100%;
+        border-radius: 0;
+         display: flex;
+        align-items:flex-start;
+        margin: 0;
+        justify-content: center;
+        gap: 20px;
+        padding: 30px 50px;
+        position: sticky;
+        top: 0;
+        box-sizing: border-box;
+    }
+    .logo {
+        background-color: transparent;}
+    .links {
+        display: flex;
+        gap: 100px;}
+        a {
+            text-decoration: none;
+            font-size: 20px;
+            padding: 10px 12px;
+            border-radius: 15px;
+            transition: all 0.3s;
+            color: #EAEAEA;
+        }
+        a:hover {
+            color: black;
+            background-color: #65513F;
+        }
+.container {
+        display: flex;
+        height: 70px;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #b49a75d3;
+        width: 100%;
+        max-width: 1200;
+        margin: 20px auto;
+        padding: 10px 28px;
+        border-radius: 999px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+         width: 100%;
+
+    justify-content: center;
+    gap: 40px;
+    }
+
+    .logo {
+        background-color: transparent;
+    }
+
+    .links {
+        display: flex;
+        gap: 100px;
+
+        a {
+            text-decoration: none;
+            font-size: 20px;
+            padding: 10px 12px;
+            border-radius: 15px;
+            transition: all 0.3s;
+            color: #EAEAEA;
+        }
+
+        a:hover {
+            color: black;
+            background-color: #65513F;
+        }
+
+    }
+   
+    .books{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: #cfc1a6;
+}
+.card1 ,.card2 , .card3 ,.card4 ,.card5 {
+    display: grid;
+    gap : 30px;
+    align-items: flex-end;
+    width: 100%;
+    background-color: #dbd6c8;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: right;
+    box-shadow: 0 5px 11px;
+}
+.card1 img ,.card2 img , .card3 img ,.card4 img,.card5 img{
+    width:300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.card1 h3,.card2 h3 ,.card3 h3 ,.card4 h3 ,.card5 h3{
+    font-size: 20px;
+    color: #3c3229;
+}
+.card1 p,.card2 p ,.card3 p ,.card4 p ,.card5 p{
+    font-size: 15px;
+    color: #180d05;
+}
+
+.buycard1, .buycard2,.buycard3,.buycard4,.buycard5{
+     background-color: rgb(101, 68, 43);
+     color: #dcd5d0;
+     border: none;
+     font-size: 20px;
+     padding: 14px 17px;
+     border-radius: 15px;
+     cursor: pointer;
+}
+
+.scrolbook{
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+}
+.scrolbook button{
+   padding: 0;
+   background-color: #42352a;
+   color: #eacfb7;
+   border: none;
+   border-radius: 50px;
+   width: 70px;
+   height: 70px;
+}
+.scrolbook a{
+    color:rgb(233, 200, 161) ;
+    font-size: 1.8vw;
+}
+@media (max-width: 768px){
+    .books{
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+   }
