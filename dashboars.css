@@ -17,6 +17,11 @@ p1{
     font-weight: 650;
     color: black;
 }
+
+.welcome-text{
+    color: #964513;
+    font-size: 20px;
+}
 /*-------------------------- Cards ----------------------------------------------------------------*/
 .container{
     display: flex;
