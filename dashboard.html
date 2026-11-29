@@ -17,7 +17,7 @@
             <div class="links">  
                  <a href="index.html">Home</a>
                  <a href="shop.html">Shop</a>
-                 <a href="index.css">Dashboard</a>
+                 <a href="dashboard.html">Dashboard</a>
                  </div>
             </div>
 
@@ -27,17 +27,17 @@
     <header>
         <h1>Readora Dashboard .</h1>
     </header>
-    <p1>Welcome to Admin Dashboard !</p1>
+    <p class="welcome-text"><span id="greeting"></span>, Welcome to Admin Dashboard!</p>
 
     <!---------------------------------------Overview------------------------------------->
     <div class="container">
         <div class="cards">
             <h3>Total books</h3>
-            <p>5</p>
+            <p id="booksCount">5</p>
         </div>
         <div class="cards">
             <h3>Total users</h3>
-            <p>4</p>
+            <p id="usersCount">4</p>
         </div>
         <div class="cards">
             <h3>Total orders</h3>
@@ -50,7 +50,7 @@
     <section>
         <div class="book-container">
     <table class="book-table">
-        <head>
+        <thead>
         <tr>
           <th>ID</th>
           <th>Book</th>
@@ -60,7 +60,7 @@
           <th>Quantity</th>
           <th>Actions</th>
         </tr>
-        </head>
+        </thead>
 
         <tbody>
         <tr>
@@ -71,7 +71,7 @@
             <td>200 EGP</td>
             <td>5</td>
             <td>
-                <button class="delete-btn">Delete</button>
+                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
             </td>
         </tr>
 
@@ -83,7 +83,7 @@
             <td>450 EGP</td>
             <td>6</td>
             <td>
-                <button class="delete-btn">Delete</button>
+                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
             </td>
         </tr>
 
@@ -95,7 +95,7 @@
             <td>360 EGP</td>
             <td>2</td>
             <td>
-                <button class="delete-btn">Delete</button>
+                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
             </td>
         </tr>
 
@@ -107,7 +107,7 @@
             <td>550 EGP</td>
             <td>8</td>
             <td>
-                <button class="delete-btn">Delete</button>
+                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
             </td>
         </tr>
 
@@ -221,7 +221,10 @@
         </button>
     </div>
 
-
+    <!-------------------------------------Copyright year---------------------------------->
+    <footer>
+        <p>&copy; <span id="year"></span> Readora. All rights reserved. </p>
+    </footer>
 
 
     <script src="index.js"></script>
