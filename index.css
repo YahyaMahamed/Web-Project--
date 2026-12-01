@@ -9,55 +9,28 @@ body {
     font-style: italic;
 }
 
-/* -------------------------- بيظبط عرض الشاشة على كذا جهاز -------------------------------- */
-
-@media (min-width: 768px) {
-    .container {
-        width: 750px;
-    }
-}
-
-@media (min-width: 992px) {
-    .container {
-        width: 970px;
-    }
-}
-
-@media (min-width: 1200px) {
-    .container {
-        width: 1170px;
-    }
-}
 
 /*---------------------------------------nav bar and logo----------------------------  */
-nav {
-    position: sticky;
-    top: 0;
-    left: 0;
-
-    .container {
-        display: flex;
-        height: 70px;
-        justify-content: space-between;
-        align-items: center;
-        background-color: #b49a75d3;
-        width: 92%;
-        max-width: 1200;
-        margin: 20px auto;
-        padding: 10px 28px;
-        border-radius: 999px;
-        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+.navbar{
+        width: 100%;
+        border-radius: 0;
+         display: flex;
+        align-items:center;
+        margin: 0;
+        justify-content: center;
+        gap: 20px;
+        padding: 15px 40px;
+        position: sticky;
+        top: 0;
+        box-sizing: border-box;
     }
-
     .logo {
-        background-color: transparent;
-    }
-
+        background-color: transparent;}
     .links {
         display: flex;
-        gap: 100px;
-
-        a {
+        align-items: center;
+        gap: 50px;}
+       a {
             text-decoration: none;
             font-size: 20px;
             padding: 10px 12px;
@@ -65,15 +38,29 @@ nav {
             transition: all 0.3s;
             color: #EAEAEA;
         }
-
         a:hover {
             color: black;
             background-color: #65513F;
         }
-
+.nav-container {
+        display: flex;
+        height: 70px;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #b49a75d3;
+        width: 100%;
+        max-width: 1200;
+        margin: 20px auto;
+        padding: 10px 28px;
+        border-radius: 999px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+         width: 100%;
+         justify-content: center;
+         gap: 40px;
     }
-}
 
+  
+   
 /* ------------------------------------- home image------------------------------------------------*/
 section.landing {
     img {
@@ -122,7 +109,7 @@ section.landing {
     position: absolute;
     top: 50%;
     right: 32%;
-    width: 15%;
+    width: 20%;
     cursor: pointer;
 
 }
@@ -137,33 +124,80 @@ section.landing {
     box-shadow: 0 5px 15px rgba(229, 215, 186, 0.4);
 }
 
-.scroldashboard {
+.scroldashboard{
     position: fixed;
-    background-color: #C9A45C;
-    border: 1px solid #C9A45C;
-    border-radius: 50%;
-    color: black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    right: 10px;
-    bottom: 10px;
-    width: 35px;
-    height: 35px;
-    cursor: pointer;
-    transition: 0.3s;
+    right: 30px;
+    bottom: 30px;
+}
+.scroldashboard button{
+   padding: 0;
+   background-color: #42352a;
+   color: #eacfb7;
+   border: none;
+   border-radius: 40px;
+   width: 50px;
+   height: 50px;
+}
+.scroldashboard a{
+     color: antiquewhite;
+    font-size: 1.8vw;
 }
 
+   @media (max-width: 992px) {
 
-.scroldashboard a {
-    text-decoration: none;
-    color: black;
-}
+    .navbar{
+        padding: 15px 25px;
+    }
+    
+    .links{
+        gap: 25px;
+    }
 
-.scroldashboard:hover {
-    background-color: #C9A45C;
-    color: #2B1235;
-    transform: translatey(-5px);
-    box-shadow: 0 5px 15px rgba(201, 164, 92, 0, 4);
+    .logo {
+        width: 150px;
+        height: auto;
+    }
+   }
 
+      @media (max-width: 600px){
+
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px ;
+    }
+    
+    .links{
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .links a {
+        font-size: 15px;
+        padding: 8px;
+    }
+
+    .logo {
+        width: 130px;
+        height: auto;
+   }
+
+    .detail{
+        padding: 20px;
+        text-align: center;
+    }
+
+    .detail h1 {
+        font-size: 15px;
+    }
+
+    .btn{
+       width: 40px;
+       height: 50;
+    }
+
+    .btn a{
+        font-size: 10px;
+    }
 }
