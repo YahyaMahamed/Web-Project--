@@ -55,91 +55,62 @@
     justify-content: center;
     gap: 40px;
     }
-
-    .logo {
-        background-color: transparent;
-    }
-
-    .links {
+    #books{
         display: flex;
-        gap: 100px;
-
-        a {
-            text-decoration: none;
-            font-size: 20px;
-            padding: 10px 12px;
-            border-radius: 15px;
-            transition: all 0.3s;
-            color: #EAEAEA;
-        }
-
-        a:hover {
-            color: black;
-            background-color: #65513F;
-        }
-
+        gap: 30px;
+        align-items: flex-start;
+        padding-top: 40px;
+        margin: 0 auto;
+        width: 80%;
     }
-   
-    .books{
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding: 20px;
-    background-color: #cfc1a6;
-}
-.card1 ,.card2 , .card3 ,.card4 ,.card5 {
-    display: grid;
-    gap : 30px;
-    align-items: flex-end;
-    width: 100%;
-    background-color: #dbd6c8;
-    padding: 20px;
-    border-radius: 20px;
-    text-align: right;
-    box-shadow: 0 5px 11px;
-}
-.card1 img ,.card2 img , .card3 img ,.card4 img,.card5 img{
+    .info{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+img{ 
     width:300px;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 10px;
+    border-radius: 20px 15px;
 }
-.card1 h3,.card2 h3 ,.card3 h3 ,.card4 h3 ,.card5 h3{
+h1{text-align: center;
+    font-size: 50px;
+    color: #3b3127;
+}
+.author{ text-align: left;
+    font-size: 35px;
+    color: #030303;
+}
+.des{
+    text-align: left;
+    color: #030303;
     font-size: 20px;
-    color: #3c3229;
 }
-.card1 p,.card2 p ,.card3 p ,.card4 p ,.card5 p{
-    font-size: 15px;
-    color: #180d05;
+.price{ text-align: left;
+    color: #030303;
+    font-size: 30px;
 }
-
-.buycard1, .buycard2,.buycard3,.buycard4,.buycard5{
-     background-color: rgb(101, 68, 43);
-     color: #dcd5d0;
-     border: none;
-     font-size: 20px;
-     padding: 14px 17px;
-     border-radius: 15px;
-     cursor: pointer;
+.buy-btn{ text-align: center;
+    background-color: #3b3127;
+    border: none;
+    color: #EAEAEA;
+    font-size: 30px;
+    border-radius: 15px;
 }
-
 .scrolbook{
     position: fixed;
     right: 30px;
     bottom: 30px;
-}
-.scrolbook button{
-   padding: 0;
-   background-color: #42352a;
-   color: #eacfb7;
-   border: none;
-   border-radius: 50px;
-   width: 70px;
-   height: 70px;
-}
-.scrolbook a{
-    color:rgb(233, 200, 161) ;
-    font-size: 1.8vw;
+    width: 70px;
+    height: 70px;
+    background-color: rgb(77, 53, 11);
+    border-radius: 50px;
+    color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 2vw;    
+    cursor: pointer;
 }
 @media (max-width: 768px){
     .books{
