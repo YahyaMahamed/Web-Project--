@@ -34,7 +34,7 @@ nav {
     position: sticky;
     top: 0;
     left: 0;
-
+    
     .container {
         display: flex;
         height: 70px;
@@ -131,31 +131,19 @@ section.landing {
 
 .scroldashboard {
     position: fixed;
-    background-color: #C9A45C;
-    border: 1px solid #C9A45C;
-    border-radius: 50%;
-    color: black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     right: 10px;
     bottom: 10px;
+}
+
+.scroldashboard button {
+    background-color: rgb(77, 53, 11);
+    border: none;
     width: 35px;
     height: 35px;
-    cursor: pointer;
-    transition: 0.3s;
+    border-radius: 30px;
 }
-
 
 .scroldashboard a {
-    text-decoration: none;
-    color: black;
-}
-
-.scroldashboard:hover {
-    background-color: #C9A45C;
-    color: #2B1235;
-    transform: translatey(-5px);
-    box-shadow: 0 5px 15px rgba(201, 164, 92, 0, 4);
-
+    color: rgb(217, 180, 135);
+    font-size: 1.3vw;
 }
