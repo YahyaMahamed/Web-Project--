@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;}
+    body{
+        margin: 0;
+        padding: 0;
+        background-color: rgb(173, 160, 144);
+    }
+    .navbar{
+        width: 100%;
+        border-radius: 0;
+         display: flex;
+        align-items:flex-start;
+        margin: 0;
+        justify-content: center;
+        gap: 20px;
+        padding: 30px 50px;
+        position: sticky;
+        top: 0;
+        box-sizing: border-box;
+    }
+    .logo {
+        background-color: transparent;}
+    .links {
+        display: flex;
+        gap: 100px;}
+        a {
+            text-decoration: none;
+            font-size: 20px;
+            padding: 10px 12px;
+            border-radius: 15px;
+            transition: all 0.3s;
+            color: #EAEAEA;
+        }
+        a:hover {
+            color: black;
+            background-color: #65513F;
+        }
+.container {
+        display: flex;
+        height: 70px;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #b49a75d3;
+        width: 100%;
+        max-width: 1200;
+        margin: 20px auto;
+        padding: 10px 28px;
+        border-radius: 999px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+         width: 100%;
+
+    justify-content: center;
+    gap: 40px;
+    }
+    #books{
+        display: flex;
+        gap: 30px;
+        align-items: flex-start;
+        padding-top: 40px;
+        margin: 0 auto;
+        width: 80%;
+    }
+    .info{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+img{ 
+    width:300px;
+    border-radius: 20px 15px;
+}
+h1{text-align: center;
+    font-size: 50px;
+    color: #3b3127;
+}
+.author{ text-align: left;
+    font-size: 35px;
+    color: #030303;
+}
+.des{
+    text-align: left;
+    color: #030303;
+    font-size: 20px;
+}
+.price{ text-align: left;
+    color: #030303;
+    font-size: 30px;
+}
+.buy-btn{ text-align: center;
+    background-color: #3b3127;
+    border: none;
+    color: #EAEAEA;
+    font-size: 30px;
+    border-radius: 15px;
+}
+.scrolbook{
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 70px;
+    height: 70px;
+    background-color: rgb(77, 53, 11);
+    border-radius: 50px;
+    color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 2vw;    
+    cursor: pointer;
+}
+@media (max-width: 768px){
+    .books{
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+   }
