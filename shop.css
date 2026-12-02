@@ -104,3 +104,14 @@ h3{
         padding: 15px;
     }
    }
+
+   /*----------------------------------------copyright------------------------------------*/
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: left;
+    padding: 1rem;
+    color: #aea2a2;
+}

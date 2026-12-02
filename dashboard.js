@@ -23,3 +23,6 @@ async function loadBooks(){
                loadBooks();        
 }
 loadBooks();
+
+//copyright
+document.getElementById("year").textContent = new Date().getFullYear();
