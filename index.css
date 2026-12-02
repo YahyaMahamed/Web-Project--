@@ -90,12 +90,25 @@ section.landing {
 
 /*----------------------------------------Greeting-----------------------------------*/
 #greeting{
-    color: #d9b88f;
+    color: #c6a45f;
     font-weight: bold;
 }
 .welcome-title{
     color: #fff8ec;
 }
+
+/*----------------------------------------copyright------------------------------------*/
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: left;
+    padding: 1rem;
+    color: #aea2a2;
+}
+
+
 /* -------------------------------------- H ------------------------------------     */
 .detail {
     h1 {
