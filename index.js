@@ -6,16 +6,17 @@ const container = document.getElementById("books");
 
 async function loadBook() {
   try {
-    const res = await fetch(`https://6b0dcb7d895470b8a160ed42.mockapi.io/books/${bookId}`);
+    const res = await fetch(`https://6b0dcb7d895470b8a160ed42.mockapi.io/books`);
    // id هنبحث ب ال
-    const book = await res.json();
-
+    const books = await res.json();
+    const book = books.find(b=> String(b.id)===String(bookId));
     container.innerHTML = `
       <img src="${book.image}" alt="${book.title}">
       <div class="info">
       <h1>${book.title}</h1>
       <p class="author"><b>Author : </b>${book.author}</p>
       <p class="des"><b>Description : </b>${book.description}</p>
+      <p class="category"><b>Category : </b>${book.category}</p>
       <p class="price"><b>Price : </b> ${book.price} EGP</p>
       <button class="buy-btn">Buy It</button>
       </div>

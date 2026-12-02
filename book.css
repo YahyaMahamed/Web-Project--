@@ -96,6 +96,11 @@ h1{text-align: center;
     font-size: 30px;
     border-radius: 15px;
 }
+.category{
+    text-align: left;
+    color: #030303;
+    font-size: 25px;
+}
 .scrolbook{
     position: fixed;
     right: 30px;
