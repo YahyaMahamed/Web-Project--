@@ -1,49 +1,31 @@
-//---------------------------------------Delete--------------------------------------//
-localStorage.removeItem("deletedBooks");
-function deleteBook(btn) {
-    if(confirm("Delete this book?")){
-        const row= btn.closest("tr");
-        const id = row.cells[0].textContent.trim();
-        const deleted = JSON.parse(localStorage.getItem("deletedBooks")) || [];
-        deleted.push(id);
-        localStorage.setItem("deletedBooks", JSON.stringify(deleted)) 
-        row.remove();
-        updateCounts();
-    }
+const params = new URLSearchParams(window.location.search);
+const bookId = params.get("id");
+// علشان نعرف انهي كتاب هنجيب بياناته id هنجيب ال 
+
+const container = document.getElementById("books");
+
+async function loadBook() {
+  try {
+    const res = await fetch(`https://6b0dcb7d895470b8a160ed42.mockapi.io/books/${bookId}`);
+   // id هنبحث ب ال
+    const book = await res.json();
+
+    container.innerHTML = `
+      <img src="${book.image}" alt="${book.title}">
+      <div class="info">
+      <h1>${book.title}</h1>
+      <p class="author"><b>Author : </b>${book.author}</p>
+      <p class="des"><b>Description : </b>${book.description}</p>
+      <p class="price"><b>Price : </b> ${book.price} EGP</p>
+      <button class="buy-btn">Buy It</button>
+      </div>
+    `;
+// $ : علشان بتتغير كل ما الايدي يتغير
+//  b : علشان الكلمه تكون اتقل ك لون
+  } catch (error) {
+    // زي ما قولتلكم بقي ابقوا اعملوا error page
+    container.innerHTML = "<p>Book not found</p>";
+  }
 }
 
-function deleteUser(btn) {
-    if(confirm("Delete this User?")){
-        btn.closest("tr").remove();
-        updateCounts();
-    }
-}
-
-function updateCounts(){
-    document.getElementById("booksCount").textContent =
-    document.querySelectorAll(".book-table tbody tr").length;
-    document.getElementById("usersCount").textContent =
-    document.querySelectorAll(".manage table tr:not(:first-child)").length;
-}
-
-//-------------------------------------Copyright year----------------------------------//
-const yearEl = document.getElementById("year");
-if(yearEl){
-    yearEl.textContent = new Date().getFullYear();
-}
-
-
-//------------------------------------------Greeting------------------------------------//
-const greetingEl = document.getElementById("greeting");
-if(greetingEl){
-    const hour = new Date().getHours();
-    let greeting;
-    if(hour<12){
-        greeting = "Good morning";
-    }else if (hour<18){
-        greeting = "Good afternoon";
-    }else{
-        greeting = "Good evening";
-    }
-    greetingEl.textContent = greeting;
-}
+loadBook();

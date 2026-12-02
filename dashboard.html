@@ -55,111 +55,48 @@
           <th>ID</th>
           <th>Book</th>
           <th>Author</th>
-          <th>Category</th>
-          <th>Price</th>
-          <th>Quantity</th>
+          <th>price</th>
           <th>Actions</th>
         </tr>
         </thead>
 
-        <tbody>
-        <tr>
-            <td>2067</td>
-            <td>The hobbit</td>
-            <td>J.R.R Tolkien</td>
-            <td>Novels</td>
-            <td>200 EGP</td>
-            <td>5</td>
-            <td>
-                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
-            </td>
-        </tr>
-
-        <tr>
-            <td>1257</td>    
-            <td>Treasure Island</td>
-            <td>Robert Louis Stevenson</td>
-            <td>Novels</td>
-            <td>450 EGP</td>
-            <td>6</td>
-            <td>
-                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
-            </td>
-        </tr>
-
-        <tr>
-            <td>6990</td>    
-            <td>Count of Monte Cristo</td>
-            <td>Alexandre Dumas</td>
-            <td>Novels</td>
-            <td>360 EGP</td>
-            <td>2</td>
-            <td>
-                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
-            </td>
-        </tr>
-
-        <tr>
-            <td>5468</td>    
-            <td>The adventures of Sherlock Holmes</td>
-            <td>Arthur Conan Doyle</td>
-            <td>Novels</td>
-            <td>550 EGP</td>
-            <td>8</td>
-            <td>
-                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
-            </td>
-        </tr>
-
-        <tr>
-            <td>8327</td>    
-            <td>Frankenstien</td>
-            <td>Mary Shelley</td>
-            <td>Novels</td>
-            <td>375 EGP</td>
-            <td>4</td>
-            <td>
-                <button class="delete-btn" onclick="deleteBook(this)">Delete</button>
-                <!--class عشان css , onclick  عشان js -->
-            </td>
-        </tr>
-        </tbody>
+        <tbody id="booksBody"></tbody>
     </div>
     </table>
 </section>
       <!----------------------------------Add books---------------------------------------->  
     <section class="add">
         <div class="add-book-container">
-          <h2>Add New Book</h2>
-         <form class="add-book-form">
+        <h2>Add New Book</h2>
+        <form class="add-book-form" id="addBookForm">
             <div class="form-group">
                 <label for="id">ID</label><br>
-                <input type="number" id="id" name="id" required><br><br>
+                <input type="number" name="id" required><br><br>
             </div>
 
             <div class="form-group">
                 <label for="title">Book Title</label><br>
-                <input type="text" id="title" name="title" required><br><br>
+                <input type="text" name="title" required><br><br>
             </div>
 
             <div class="form-group">
                 <label for="name">Author</label><br>
-                <input type="text" id="name" name="name" required><br><br>
+                <input type="text" name="name" required><br><br>
             </div>
 
              <div class="form-group">
                  <label for="category">Category</label><br> 
-                 <input type="text" id="category" name="category" required><br><br>
+                 <input type="text" name="category" required><br><br>
             </div>
 
             <div class="form-group">
                 <label for="price">Price</label><br>
-                <input type="number" id="price" name="price" required><br><br>
+                <input type="number" name="price" required><br><br>
             </div>
    
             <div class="form-group">
                <label for="Quantity">Quantity</label><br>
-               <input type="number" id="Quantity" name="Quantity" required><br><br>
+               <input type="number" name="Quantity" required><br><br>
             </div>
             <button type="submit" class="add-book-btn">Add book</button>
          </form>
@@ -227,7 +164,7 @@
     </footer>
 
 
-    <script src="index.js"></script>
+    <script src="dashboard.js"></script>
 </body>
 
 </html>
