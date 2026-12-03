@@ -8,15 +8,15 @@
         padding: 0;
         background-color: rgb(173, 160, 144);
     }
-    .navbar{
+  .navbar{
         width: 100%;
         border-radius: 0;
          display: flex;
-        align-items:flex-start;
+        align-items:center;
         margin: 0;
         justify-content: center;
         gap: 20px;
-        padding: 30px 50px;
+        padding: 15px 40px;
         position: sticky;
         top: 0;
         box-sizing: border-box;
@@ -25,8 +25,9 @@
         background-color: transparent;}
     .links {
         display: flex;
-        gap: 100px;}
-        a {
+        align-items: center;
+        gap: 50px;}
+       a {
             text-decoration: none;
             font-size: 20px;
             padding: 10px 12px;
@@ -38,7 +39,7 @@
             color: black;
             background-color: #65513F;
         }
-.container {
+.book-container {
         display: flex;
         height: 70px;
         justify-content: space-between;
@@ -105,17 +106,19 @@ h1{text-align: center;
     position: fixed;
     right: 30px;
     bottom: 30px;
-    width: 70px;
-    height: 70px;
-    background-color: rgb(77, 53, 11);
-    border-radius: 50px;
-    color: antiquewhite;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-decoration: none;
-    font-size: 2vw;    
-    cursor: pointer;
+}
+.scrolbook button{
+   padding: 0;
+   background-color: #42352a;
+   color: #eacfb7;
+   border: none;
+   border-radius: 50px;
+   width: 50px;
+   height: 50px;
+}
+.scrolbook a{
+    color:rgb(233, 200, 161) ;
+    font-size: 1.8vw;
 }
 @media (max-width: 768px){
     .books{
@@ -123,3 +126,60 @@ h1{text-align: center;
         padding: 15px;
     }
    }
+
+      @media (max-width: 992px) {
+
+    .navbar{
+        padding: 15px 25px;
+    }
+    
+    .links{
+        gap: 25px;
+    }
+
+    .logo {
+        width: 150px;
+        height: auto;
+    }
+   }
+
+   @media (max-width: 600px){
+
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px ;
+    }
+    
+    .links{
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .links a {
+        font-size: 15px;
+        padding: 8px;
+    }
+
+    .logo {
+        width: 130px;
+        height: auto;
+   }
+
+    section.landing {
+        img{
+            max-width: 100%;
+            height: auto;
+        }
+    }
+
+    .detail{
+        padding: 20px;
+        text-align: center;
+    }
+
+    .detail h1 {
+        font-size: 25px;
+    }
+}
