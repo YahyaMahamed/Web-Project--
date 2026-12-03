@@ -4,21 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="dashboars.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/dashboars.css">
     <title>Book Store</title>
 </head>
 
 <body>
     <div class="navbar" id="navbar">
         <nav>
-            <div class="container">
-                <div class="logo"><img src="images/logo.png" alt="raedora" width="200px " height="90"></div>
-                <div class="links">
-                    <a href="index.html">Home</a>
-                    <a href="shop.html">Shop</a>
-                    <a href="dashboard.html">Dashboard</a>
-                </div>
+                 <div class="nav-container">
+            <div class="logo"><img src="images/logo.png" alt="raedora" width="200px " height="90"></div>
+            <div class="links">  
+                 <a href="index.html">Home</a>
+                 <a href="shop.html">Shop</a>
+                 <a href="dashboard.html">Dashboard</a>
+                 </div>
             </div>
 
         </nav>
@@ -45,20 +45,20 @@
         </div>
     </div>
 
-
-    <!------------------------------------informations----------------------------------->
-    <section>
+    
+        <!------------------------------------informations----------------------------------->   
+     <section>
         <div class="book-container">
-            <table class="book-table">
-                <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Book</th>
-                        <th>Author</th>
-                        <th>price</th>
-                        <th>Actions</th>
-                    </tr>
-                </thead>
+     <table class="book-table">
+        <thead>
+        <tr>
+          <th>ID</th>
+          <th>Book</th>
+          <th>Author</th>
+          <th>price</th>
+          <th>Actions</th>
+        </tr>
+        </thead>
 
                 <tbody id="booksBody"></tbody>
         </div>
@@ -66,9 +66,9 @@
     </section>
     <!----------------------------------Add books---------------------------------------->
     <section class="add">
-        <div id="add-book-container" class="add-book-container">
-            <h2>Add New Book</h2>
-            <form class="add-book-form" id="addBookForm">
+        <div class="add-book-container">
+        <h2>Add a New Book</h2>
+        <form class="add-book-form" id="addBookForm">
 
                 <div class="form-group">
                     <label for="title">Book Title</label><br>
@@ -106,57 +106,77 @@
                 </div>
                 <input type="submit" class="add-book-btn">
             </form>
+            <div class="form-group">
+                <label for="price">Price</label><br>
+                <input type="number" id="price" name="price" required><br><br>
+            </div>
+   
+            <div class="form-group">
+               <label for="Quantity">Quantity</label><br>
+               <input type="number" id="quantity" name="quantity" required><br><br>
+            </div>
+            <button type="submit" class="add-book-btn">Add a book</button>
+         </form>
         </div>
     </section>
 
     <!--------------------------------Manage Users---------------------------------------->
-    <section class="manage">
+   <section class="manage">
+
+    <div class="user-container">
         <h2>Manage Users</h2>
-        <table>
-            <tr>
-                <th>User ID</th>
-                <th>Name</th>
-                <th>Email</th>
-                <th>Actions</th>
-            </tr>
 
-            <tr>
-                <td>56</td>
-                <td>Mohamed Hassan</td>
-                <td>mohamed@gmail.com</td>
-                <td>
-                    <button class="delete" onclick="deleteUser(this)">Delete</button>
-                </td>
-            </tr>
+        <table class="user-table">
+            <thead>
+                <tr>
+                    <th>User ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
 
-            <tr>
-                <td>68</td>
-                <td>Sara Ahmed</td>
-                <td>sara@gmail.com</td>
-                <td>
-                    <button class="delete" onclick="deleteUser(this)">Delete</button>
-                </td>
-            </tr>
+            <tbody>
+                <tr>
+                    <td>56</td>
+                    <td>Mohamed Hassan</td>
+                    <td>mohamed@gmail.com</td>
+                    <td>
+                        <button class="delete-user-btn" onclick="deleteUser(this)"> Delete </button>
+                    </td>
+                </tr>
 
-            <tr>
-                <td>39</td>
-                <td>Saja Hassan</td>
-                <td>saja@gmail.com</td>
-                <td>
-                    <button class="delete" onclick="deleteUser(this)">Delete</button>
-                </td>
-            </tr>
+                <tr>
+                    <td>68</td>
+                    <td>Sara Ahmed</td>
+                    <td>sara@gmail.com</td>
+                    <td>
+                        <button class="delete-user-btn" onclick="deleteUser(this)">Delete </button>
+                    </td>
+                </tr>
 
-            <tr>
-                <td>89</td>
-                <td>Malak Sayed</td>
-                <td>malak@gmail.com</td>
-                <td>
-                    <button class="delete" onclick="deleteUser(this)">Delete</button>
-                </td>
-            </tr>
+                <tr>
+                    <td>39</td>
+                    <td>Saja Hassan</td>
+                    <td>saja@gmail.com</td>
+                    <td>
+                        <button class="delete-user-btn" onclick="deleteUser(this)"> Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>89</td>
+                    <td>Malak Sayed</td>
+                    <td>malak@gmail.com</td>
+                    <td>
+                        <button class="delete-user-btn" onclick="deleteUser(this)">Delete </button>
+                    </td>
+                </tr>
+            </tbody>
         </table>
-    </section>
+
+    </div>
+</section>
 
     <div class="scroldashboard">
         <button>

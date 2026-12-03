@@ -19,7 +19,7 @@ async function loadBook() {
       <p class="des"><b>Description : </b>${book.description}</p>
       <p class="category"><b>Category : </b>${book.category}</p>
       <p class="price"><b>Price : </b> ${book.price} EGP</p>
-      <button class="buy-btn">Buy It</button>
+      <button class="buy-btn" onclick="window.location.href='checkout.html'">Buy It</button>
       </div>
     `;
 // $ : علشان بتتغير كل ما الايدي يتغير
