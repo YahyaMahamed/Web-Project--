@@ -15,5 +15,4 @@ login.addEventListener("submit", (e) => {
     } else {
         alert("Wrong email or password");
     }
-
 });
