@@ -30,33 +30,24 @@ body {
 }
 
 /*---------------------------------------nav bar and logo----------------------------  */
-nav {
-    position: sticky;
-    top: 0;
-    left: 0;
-
-    .container {
-        display: flex;
-        height: 70px;
-        justify-content: space-between;
-        align-items: center;
-        background-color: #b49a75d3;
-        width: 92%;
-        max-width: 1200;
-        margin: 20px auto;
-        padding: 10px 28px;
-        border-radius: 999px;
-        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+.navbar{
+        width: 100%;
+        border-radius: 0;
+         display: flex;
+        align-items:flex-start;
+        margin: 0;
+        justify-content: center;
+        gap: 20px;
+        padding: 30px 50px;
+        position: sticky;
+        top: 0;
+        box-sizing: border-box;
     }
-
     .logo {
-        background-color: transparent;
-    }
-
+        background-color: transparent;}
     .links {
         display: flex;
-        gap: 100px;
-
+        gap: 100px;}
         a {
             text-decoration: none;
             font-size: 20px;
@@ -65,14 +56,27 @@ nav {
             transition: all 0.3s;
             color: #EAEAEA;
         }
-
         a:hover {
             color: black;
             background-color: #65513F;
         }
+.container {
+        display: flex;
+        height: 70px;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #b49a75d3;
+        width: 100%;
+        max-width: 1200;
+        margin: 20px auto;
+        padding: 10px 28px;
+        border-radius: 999px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+         width: 100%;
 
+    justify-content: center;
+    gap: 40px;
     }
-}
 
 /* ------------------------------------- home image------------------------------------------------*/
 section.landing {
@@ -152,31 +156,19 @@ footer{
 
 .scroldashboard {
     position: fixed;
-    background-color: #C9A45C;
-    border: 1px solid #C9A45C;
-    border-radius: 50%;
-    color: black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     right: 10px;
     bottom: 10px;
+}
+
+.scroldashboard button {
+    background-color: rgb(77, 53, 11);
+    border: none;
     width: 35px;
     height: 35px;
-    cursor: pointer;
-    transition: 0.3s;
+    border-radius: 30px;
 }
-
 
 .scroldashboard a {
-    text-decoration: none;
-    color: black;
-}
-
-.scroldashboard:hover {
-    background-color: #C9A45C;
-    color: #2B1235;
-    transform: translatey(-5px);
-    box-shadow: 0 5px 15px rgba(201, 164, 92, 0, 4);
-
+    color: rgb(217, 180, 135);
+    font-size: 1.3vw;
 }

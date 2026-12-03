@@ -66,39 +66,45 @@
 </section>
       <!----------------------------------Add books---------------------------------------->  
     <section class="add">
-        <div class="add-book-container">
+        <div id="add-book-container" class="add-book-container">
         <h2>Add New Book</h2>
         <form class="add-book-form" id="addBookForm">
-            <div class="form-group">
-                <label for="id">ID</label><br>
-                <input type="number" name="id" required><br><br>
-            </div>
 
             <div class="form-group">
                 <label for="title">Book Title</label><br>
-                <input type="text" name="title" required><br><br>
+                <input type="text" id="title"  name="title" required><br><br>
             </div>
 
             <div class="form-group">
-                <label for="name">Author</label><br>
-                <input type="text" name="name" required><br><br>
+                <label for="title">Book IMG</label><br>
+                <input type="file" id="img" name="img" required><br><br>
+            </div>
+
+            <div class="form-group">
+                <label for="author">Author</label><br>
+                <input type="text" id="author" name="author" required><br><br>
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description</label><br>
+                <input type="text" id="description" name="description" required><br><br>
             </div>
 
              <div class="form-group">
                  <label for="category">Category</label><br> 
-                 <input type="text" name="category" required><br><br>
+                 <input type="text" id="category" name="category" required><br><br>
             </div>
 
             <div class="form-group">
                 <label for="price">Price</label><br>
-                <input type="number" name="price" required><br><br>
+                <input type="number" id="price" name="price" required><br><br>
             </div>
    
             <div class="form-group">
                <label for="Quantity">Quantity</label><br>
-               <input type="number" name="Quantity" required><br><br>
+               <input type="number" id="quantity" name="quantity" required><br><br>
             </div>
-            <button type="submit" class="add-book-btn">Add book</button>
+            <input type="submit" class="add-book-btn">
         </form>
         </div>
     </section>
