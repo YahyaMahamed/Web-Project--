@@ -17,44 +17,7 @@ async function loadBooks() {
              </td>
              </tr>`).join("");
 }
-async function deleteBook(id) {
-   if (!confirm("Delete this book?")) return;
-   await fetch(`${API_URL}/${id}`, { method: "DELETE" });
-   loadBooks();
-}
 loadBooks();
 
-
-
-form.addEventListener("submit", async function (e) {
-   e.preventDefault();
-
-   const title = document.getElementById("title").value;
-   const img = document.getElementById("img").value;
-   const author = document.getElementById("author").value;
-   const category = document.getElementById("category").value;
-   const price = document.getElementById("price").value;
-   const quantity = document.getElementById("quantity").value;
-   const description = document.getElementById("description").value;
-
-   const newBook = {
-      title: title,
-      img: img,
-      author: author,
-      category: category,
-      price: price,
-      quantity: quantity,
-      description:description
-
-   }
-
-   await fetch(API_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(newBook)
-   });
-
-   form.reset();
-   loadBooks();
-
-});
+//copyright
+document.getElementById("year").textContent = new Date().getFullYear();
