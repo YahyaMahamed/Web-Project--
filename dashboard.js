@@ -1,3 +1,7 @@
+if (localStorage.getItem("isadmin") !== "true") {
+   window.location.href = "login.html";
+}
+
 const API_URL = "https://6b0dcb7d895470b8a160ed42.mockapi.io/books";
 const booksBody = document.getElementById("booksBody");
 const form = document.getElementById("addBookForm");
