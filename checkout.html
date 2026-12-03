@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="checkout.css">
+    <title>Check Out Page</title>
+</head>
+
+<body>
+        <button type="button" id="back" onclick="window.location.href='shop.html'"><-</button>
+    </div>
+    <div class="check">
+    <h2>Check Out !</h2>
+    <div class="order">
+<form id="orderform">
+   <p>Your Name <input type="text" id="name" placeholder="Enter your full name" required></p><br>
+    <p>Your Phone Number <input type="tel" id="phone" placeholder="Enter your phone number" required></p><br>
+    <p>Another Number <input type="tel" id="phone2" placeholder="Enter anther phone number"></p><br>
+    <p>Your Address <input type="text" id="address" placeholder="Enter your address" required></p><br>
+    <p>Your Area <input type="text" id="area" placeholder="Area" required></p><br><br>
+    <button type="submit" id="submitbtn">Confirm Order</button>
+</form>
+</div>
+
+<div class="suc">
+<p id="sucmsg" style="display: none" ;>Order Placed Successfully !!</p>
+</div>
+
+</div>
+
+    <script src="checkout.js"></script>
+</body>
+</html>
