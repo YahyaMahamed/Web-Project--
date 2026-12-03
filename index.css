@@ -94,11 +94,15 @@ section.landing {
 
 /*----------------------------------------Greeting-----------------------------------*/
 #greeting{
-    color: #c6a45f;
+    color: #d5b36e;
     font-weight: bold;
 }
 .welcome-title{
-    color: #fff8ec;
+    color: #c7afa9;
+    position: relative;
+    /*كتبتها عشان افعل ال z-indexلانها مبتشتغلش على static*/
+    z-index: 100;
+    /*تخليها تظهر فوق الطبقات*/
 }
 
 /*----------------------------------------copyright------------------------------------*/
@@ -171,4 +175,7 @@ footer{
 .scroldashboard a {
     color: rgb(217, 180, 135);
     font-size: 1.3vw;
+}
+.detail h1 , .detail .btn{
+    z-index: 100;
 }
