@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(225, 205, 162);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login{
+    background-color: rgb(195, 171, 140);
+    border-radius: 20px;
+    padding: 30px;
+    display:block;
+    align-items: center;
+    text-align: center;
+    color: rgb(26, 17, 9);
+    font-size: 30px;
+   width: 500px;
+   max-width: 90%;
+  
+}
+input{
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+    color: black;
+}
+h1{
+    font-size: 60px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(34, 25, 16);
+}
+#loginsub{
+    padding: 10px 15px;
+    background-color: rgb(26, 17, 9);
+    color: #EAEAEA;
+}
