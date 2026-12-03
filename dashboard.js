@@ -19,10 +19,14 @@ async function loadBooks() {
       </tr>`).join("");
    }
    loadBooks();
+   async function deleteBook(id) {
+      await fetch(`${API_URL}/${id}` , {method: "DELETE"});
+         loadBooks();
+   }
    
    //copyright
    document.getElementById("year").textContent = new Date().getFullYear();
-   
+
    if (localStorage.getItem("isadmin") !== "true") {
       window.location.href = "login.html";
    }

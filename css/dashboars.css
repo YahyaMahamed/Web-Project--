@@ -369,3 +369,9 @@ p1{
 
 }
 
+#logout{
+    padding: 10px 15px;
+    background-color: rgb(209, 11, 11);
+    color: #EAEAEA;
+    border-radius: 50px;
+}
