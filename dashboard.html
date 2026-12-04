@@ -113,48 +113,16 @@
     <section class="manage">
         <h2>Manage Users</h2>
         <table>
+          <thead>
             <tr>
-                <th>User ID</th>
-                <th>Name</th>
-                <th>Email</th>
-                <th>Actions</th>
+                <th>name</th>
+                <th>email</th>
+                <th>phone</th>
+                <th>password</th>
+                <th>id</th>
             </tr>
-            
-            <tr>
-                <td>56</td>
-                <td>Mohamed Hassan</td>
-                <td>mohamed@gmail.com</td>
-                <td>
-                    <button class="delete" onclick="deleteUser(this)">Delete</button>
-                </td>
-            </tr>
-
-            <tr>
-                <td>68</td>
-                <td>Sara Ahmed</td>
-                <td>sara@gmail.com</td>
-                <td>
-                    <button class="delete" onclick="deleteUser(this)">Delete</button>
-                </td>
-            </tr>
-
-            <tr>
-                <td>39</td>
-                <td>Saja Hassan</td>
-                <td>saja@gmail.com</td>
-                <td>
-                    <button class="delete" onclick="deleteUser(this)">Delete</button>
-                </td>
-            </tr>
-
-            <tr>
-                <td>89</td>
-                <td>Malak Sayed</td>
-                <td>malak@gmail.com</td>
-                <td>
-                    <button class="delete" onclick="deleteUser(this)">Delete</button>
-                </td>
-            </tr>
+          </thead>
+          <tbody id="usersBody"></tbody>
         </table>
     </section>
 
