@@ -1,3 +1,10 @@
+//Delete books
+
+
+if (localStorage.getItem("isadmin") !== "true") {
+      window.location.href = "login.html";
+   }
+
 
 const API_URL = "https://6b0dcb7d895470b8a160ed42.mockapi.io/books";
 const booksBody = document.getElementById("booksBody");
@@ -22,6 +29,68 @@ loadBooks();
 async function deleteBook(id) {
    await fetch(`${API_URL}/${id}`, { method: "DELETE" });
    loadBooks();
+   async function deleteBook(id) {
+      if(!confirm("DELETE?"))return;
+      await fetch(`${API_URL}/${id}` , {method: "DELETE"});
+         loadBooks();
+   }
+   
+   //copyright
+   document.getElementById("year").textContent = new Date().getFullYear();
+
+//------------------------------------------copyright-------------------------------------
+document.getElementById("year").textContent = new Date().getFullYear();
+
+//----------------------------------------Delete Users----------------------------------
+const USERS_URL = "https://6b0dcb7d895470b8a160ed42.mockapi.io/users";
+const usersBody = document.getElementById("usersBody");
+async function loadUsers() {
+   const res = await fetch(USERS_URL);
+   const users = await res.json();
+   //تغير ال total users
+   document.getElementById("usersCount").textContent = users.length;
+   usersBody.innerHTML = users.map(u => `
+        <tr>
+             <td>${u.name}</td>
+             <td>${u.email}</td>
+             <td>${u.phone}</td>
+             <td>${u.password}</td>
+             <td>${u.id}</td>
+             <td>
+                <button class="delete-btn" onclick="deleteUser('${u.id}')">Delete</button>
+             </td>
+             </tr>`).join("");
+}
+async function deleteUser(id) {
+   if(!confirm("DELETE?"))return;
+   await fetch(`${USERS_URL}/${id}`,{method: "DELETE"});
+   loadUsers(); 
+}
+loadUsers();
+
+
+
+ //  if (localStorage.getItem("isadmin") !== "true") {
+ //     window.location.href = "login.html";
+ //  }
+   
+   form.addEventListener("submit", async function (e) {
+      e.preventDefault();
+      
+      const title = document.getElementById("title").value;
+      const img = document.getElementById("img").value;
+      const author = document.getElementById("author").value;
+  const category = document.getElementById("category").value;
+  const price = document.getElementById("price").value;
+  const quantity = document.getElementById("quantity").value;
+  
+  const newBook = {
+    title: title,
+    img: img,
+    author: author,
+    category: category,
+    price: price,
+    quantity: quantity
 }
 
 //copyright
