@@ -278,5 +278,22 @@ footer{
         height: 50px;
         display: block;
 
-    }
+    }}
+    /*_________________________________________________________________________________________*/
+    /* عرض الشريط*/
+::-webkit-scrollbar{
+    width: 10px;
 }
+/*لون الارضيه اللي الشريط بيمشي عليها*/
+::-webkit-scrollbar-track{
+    background: #34251c;
+}
+/*لون الشريط */
+::-webkit-scrollbar-thumb{
+    background:#9e8167 ;
+    border-radius: 10px;
+}
+/*لون الشريط لما الماوس يقف عليه */
+    ::-webkit-scrollbar-thumb:hover{
+        background: #6d4d26;
+    }

@@ -114,4 +114,18 @@ a:hover {
         grid-template-columns: 1fr;
         padding: 15px;
     }
+
    }
+   ::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background: #34251c;
+}
+::-webkit-scrollbar-thumb{
+    background:#9e8167 ;
+    border-radius: 10px;
+}
+    ::-webkit-scrollbar-thumb:hover{
+        background: #6d4d26;
+    }
