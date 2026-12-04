@@ -17,52 +17,52 @@ async function loadBooks() {
       <button class="delete-btn" onclick="deleteBook('${b.id}')">Delete</button>
       </td>
       </tr>`).join("");
-   }
+}
+loadBooks();
+async function deleteBook(id) {
+   await fetch(`${API_URL}/${id}`, { method: "DELETE" });
    loadBooks();
-   async function deleteBook(id) {
-      await fetch(`${API_URL}/${id}` , {method: "DELETE"});
-         loadBooks();
-   }
-   
-   //copyright
-   document.getElementById("year").textContent = new Date().getFullYear();
+}
 
-   if (localStorage.getItem("isadmin") !== "true") {
-      window.location.href = "login.html";
+//copyright
+document.getElementById("year").textContent = new Date().getFullYear();
+
+if (localStorage.getItem("isadmin") !== "true") {
+   window.location.href = "login.html";
+}
+
+form.addEventListener("submit", async function (e) {
+   e.preventDefault();
+
+   const title = document.getElementById("title").value;
+   const img = document.getElementById("img").value;
+   const author = document.getElementById("author").value;
+   const category = document.getElementById("category").value;
+   const price = document.getElementById("price").value;
+   const quantity = document.getElementById("quantity").value;
+
+   const newBook = {
+      title: title,
+      img: img,
+      author: author,
+      category: category,
+      price: price,
+      quantity: quantity
    }
-   
-   form.addEventListener("submit", async function (e) {
-      e.preventDefault();
-      
-      const title = document.getElementById("title").value;
-      const img = document.getElementById("img").value;
-      const author = document.getElementById("author").value;
-  const category = document.getElementById("category").value;
-  const price = document.getElementById("price").value;
-  const quantity = document.getElementById("quantity").value;
-  
-  const newBook = {
-    title: title,
-    img: img,
-    author: author,
-    category: category,
-    price: price,
-    quantity: quantity
-   }
-   
+
    await fetch(API_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(newBook)
    });
-   
+
    form.reset();
    loadBooks();
-   
+
 });
 
 const logout = document.getElementById("logout");
-logout.addEventListener("click" ,()=>{
+logout.addEventListener("click", () => {
    localStorage.removeItem("isadmin");
-window.location.href = "index.html";
+   window.location.href = "index.html";
 });
