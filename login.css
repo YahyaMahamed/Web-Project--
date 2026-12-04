@@ -41,6 +41,7 @@ h1 {
     background-color: rgb(26, 17, 9);
     color: #EAEAEA;
     border-radius: 50px;
+    border: none;
 }
 
 
@@ -108,3 +109,9 @@ a:hover {
     justify-content: center;
     gap: 100px;
 }
+@media (max-width: 768px){
+    .login{
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+   }
