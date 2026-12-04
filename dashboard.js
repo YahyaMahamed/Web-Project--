@@ -66,3 +66,60 @@ logout.addEventListener("click", () => {
    localStorage.removeItem("isadmin");
    window.location.href = "index.html";
 });
+/*_______________________________________________________________________________________________*/ 
+const API_U = "https://6b0dcb7d895470b8a160ed42.mockapi.io/users";
+const tableContainer = document.querySelector(".table");
+
+async function loadTable() {
+  try {
+    const res = await fetch(API_U);
+    const table = await res.json();
+
+    const deletedTable = JSON.parse(localStorage.getItem("deletedTable")) || [];
+    //مش هيعرض الكتب اللي اتمسحت 
+    const visibleTable = table.filter(table => !deletedTable.includes(String(table.id)));
+    document.getElementById("usersCount").textContent=visibleTable.length;
+
+    tableContainer.innerHTML = "";
+
+    visibleTable.forEach(table => {
+        //هنا عملت card ل الكتاب و ب ال api هيتعمل برده للباقي 
+      const row = document.createElement("tr");
+      row.setAttribute("data-id",table.id);
+      
+      //ال data  هتتعرض بناءا على ال  id  لكل كتاب
+      row.innerHTML =`
+        <td>${table.id}</td>
+        <td>${table.name}</td>
+        <td>${table.email}</td>
+        <td><button class="delete-user">Delete</button></td>
+        `;
+      tableContainer.appendChild(row);
+      //علشان يعمل الcard
+    });
+
+  } catch (error) {
+    // ممكن هنا تحطوا صفحه للايرور و تكونوا مضبطينها ب الhtml&css
+    console.log("Error:", error);
+  }
+}
+
+loadTable();
+
+tableContainer.addEventListener("click",async(e)=>{
+   if (e.target.classList.contains("delete-user")){
+      const row = e.target.closest("tr");
+      const id = row.getAttribute("data-id");
+      await fetch(`${API_U}/${id}`,{method:"DELETE"}
+      );
+      const deletedTable=JSON.parse(localStorage.getItem("deletedTable"))|| [];
+      deletedTable.push(String(id));
+      localStorage.setItem("deletedTable",JSON.stringify(deletedTable));
+      row.remove();
+
+      const count = document.getElementById("usersCount");
+      count.textContent=Number(count.textContent)-1;
+      }}
+   )
+   
+
