@@ -286,3 +286,11 @@ section.landing {
         left: 0;
     }
 }
+
+
+/*greeting*/
+.welcome-title{
+    position: relative;
+    z-index: index 100;
+}
+
