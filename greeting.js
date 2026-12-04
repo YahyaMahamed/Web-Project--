@@ -1,3 +1,4 @@
+/* eslint-env browser */
 // -----------------------------------------Greeting--------------------------------------
 const hour = new Date().getHours();
 let greeting;

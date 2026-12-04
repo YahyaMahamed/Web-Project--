@@ -1,0 +1,392 @@
+body {
+    background-color: #f5e6cdbd;
+}
+
+h1{
+     color: black;
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 35px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px #0000;
+}
+
+p1{
+    font-family: 'Playfair Display ' , serif;
+    font-size: 25px;
+    font-weight: 650;
+    color: black;
+}
+
+.welcome-text{
+    color: #964513;
+    font-size: 20px;
+}
+/*-------------------------- Cards ----------------------------------------------------------------*/
+.container{
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+    width: 100%;
+}
+
+.cards{
+    flex: none;
+    width: 180px;
+    background-color: #D8C2A1;
+    padding: 5px;
+    border-radius: 15px;
+    border: 1px solid #BFA783;
+}
+
+.cards h3 {
+    font-family: 'Playfair Display ' , serif;
+    font-size: 18px;
+    margin: 0px 0 5px 5px;
+}
+
+.cards p{
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+    padding: 0px 10px;
+}
+/*------------------------- overview ----------------------------------------------------------*/
+.book-container{
+    width: 100%;
+    background-color: #E2D0B7;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 25px;
+    box-sizing: border-box;
+}
+
+.book-table{
+    width: 100%;
+    border-collapse: collapse;
+    color: #3B2416;
+    font-family:  'Playfair Display ' , serif;
+    font-size: 18px;
+}
+
+.book-table th{
+    background-color: #C5A77D;
+    padding: 15px 10px;
+    text-align: left;
+     border-radius: 20px;
+}
+
+.book-table td{
+    padding: 15px 10px;
+    border-bottom: 1px solid #C5A77D;
+    border-right: 1px solid #BFA783;
+    padding: 15px 12px;
+}
+
+.book-table tr:hover{
+    background-color: #D8C2A1;
+}
+
+.delete-btn{
+    background-color: #6B482D;
+    color: #F3E4CC;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-btn:hover{
+    background-color: #4A2B18;
+}
+
+/*--------------------------------- Add New Book ------------------------------------------------*/
+
+    /* Add New Book */
+
+.add-book-container {
+    width: 85%;
+    background-color: #E2D0B7;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 25px auto;
+    box-sizing: border-box;
+}
+
+.add-book-container h2 {
+    color: #3B2416;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 25px;
+}
+
+.add-book-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    gap: 15px 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.form-group label {
+    color: #3B2416;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #F3E4CC;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.add-book-btn {
+    background-color: #6B482D;
+    color: #F3E4CC;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.add-book-btn:hover {
+    background-color: #4A2B18;
+}
+ /*------------------------ Manage Users -----------------------------------*/
+
+.user-container{
+    width: 100%;
+    background-color: #E2D0B7;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 25px;
+    box-sizing: border-box;
+
+    h2{
+            color: #3B2416;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            margin-bottom: 25px;
+        }
+}
+
+.user-table{
+    width: 100%;
+    border-collapse: collapse;
+    color: #3B2416;
+    font-family:  'Playfair Display ' , serif;
+    font-size: 18px;
+}
+
+.user-table th{
+    background-color: #C5A77D;
+    padding: 15px 10px;
+    text-align: left;
+     border-radius: 20px;
+}
+
+.user-table td{
+    padding: 15px 10px;
+    border-bottom: 1px solid #C5A77D;
+    border-right: 1px solid #BFA783;
+}
+
+.user-table tbody tr:hover{
+    background-color: #D8C2A1;
+}
+
+.delete-user-btn{
+    background-color: #6B482D;
+    color: #F3E4CC;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-user-btn:hover{
+    background-color: #4A2B18;
+}
+
+/*----------------------------------------------------------------------------*/
+
+   @media (max-width : 767px) {
+
+    .navbar{
+        padding: 15px 25px;
+    }
+    
+    .links{
+        gap: 25px;
+    }
+
+    .logo {
+        width: 150px;
+        height: auto;
+    }
+
+    .container{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+        width: 6px;
+        height: 20px;
+        margin: 30px 5px 50px 5px ;
+    }
+
+    .book-container,.user-container{
+        width: 550px;
+        padding: 10px;
+    }
+
+    .book-table,.user-table{
+        min-width: 550px;
+        font-size: 14px;
+    }
+
+    .book-table th ,.book-table td ,.user-table th,.user-table td{
+        padding: 10px 8px;
+
+    }
+
+    .add-book-form{
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .add-book-container{
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .form-group input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .add-book-btn{
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .welcome-text{
+        font-size: 16px;
+    }
+
+   .manage h2,.add-book-container h2 {
+    font-size: 22px;
+   }
+}
+/*-----------------------------------------------------------------------------------*/
+@media (max-width: 1024px) and (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        width: 100%;
+        padding: 10px;
+        position: relative;
+        z-index: 2;
+    }
+
+    .nav-container {
+        width: 100%;
+        max-width: 100%;
+        margin: 20px 0 ;
+        padding: 10px;
+        gap: 0;
+        justify-content: space-evenly;
+        box-sizing: border-box;
+        height: 50px;
+    }
+
+    .links {
+        gap: 5px;
+        flex-wrap: wrap;
+        justify-content: center;
+        display: flex;
+    }
+
+    .links a {
+        font-size: 14px;
+        padding: 5px;
+    }
+
+    .logo img{
+         background-color: transparent;
+        width: 122px;
+        height: 50px;
+        display: block;
+
+    }
+
+    .container{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .cards{
+        flex: 1 1 200px;
+        box-sizing: border-box;
+    }
+
+    .form-group label {
+        width: 10px;
+        box-sizing: border-box;
+    }
+
+    
+        .form-group input{
+            width: 400px;
+            padding: 8px;
+            font-size: 10px;
+            border: 1px solid #F3E4CC;
+            border-radius: 20px;
+        }
+
+        .add-book-form{
+            display: flex;
+            flex-direction: column;
+        }
+
+    .add-book-container{
+        width: 95%;
+        box-sizing: border-box;
+    }
+
+}
+
+#logout{
+    padding: 10px 15px;
+    background-color: rgb(209, 11, 11);
+    color: #EAEAEA;
+    border-radius: 50px;
+    border: none;
+} 
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background: #34251c;
+}
+::-webkit-scrollbar-thumb{
+    background:#9e8167 ;
+    border-radius: 10px;
+}
+    ::-webkit-scrollbar-thumb:hover{
+        background: #6d4d26;
+    }

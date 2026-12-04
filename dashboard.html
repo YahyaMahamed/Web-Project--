@@ -4,26 +4,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="dashboars.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/dashboars.css">
     <title>Book Store</title>
 </head>
 
 <body>
- <div class="navbar" id="navbar">
+    <div class="navbar" id="navbar">
         <nav>
-                 <div class="container">
+                 <div class="nav-container">
             <div class="logo"><img src="images/logo.png" alt="raedora" width="200px " height="90"></div>
             <div class="links">  
                  <a href="index.html">Home</a>
                  <a href="shop.html">Shop</a>
                  <a href="dashboard.html">Dashboard</a>
+                 <button type="button" id="logout">Logout</button>
                  </div>
             </div>
 
         </nav>
     </div>
-   
+
     <header>
         <h1>Readora Dashboard .</h1>
     </header>
@@ -43,13 +44,13 @@
             <h3>Total orders</h3>
             <p>2</p>
         </div>
-        </div>
+    </div>
 
     
         <!------------------------------------informations----------------------------------->   
-    <section>
+     <section>
         <div class="book-container">
-    <table class="book-table">
+     <table class="book-table">
         <thead>
         <tr>
           <th>ID</th>
@@ -60,57 +61,60 @@
         </tr>
         </thead>
 
-        <tbody id="booksBody"></tbody>
-    </div>
-    </table>
-</section>
-      <!----------------------------------Add books---------------------------------------->  
+                <tbody id="booksBody"></tbody>
+        </div>
+        </table>
+    </section>
+    <!----------------------------------Add books---------------------------------------->
     <section class="add">
-        <div id="add-book-container" class="add-book-container">
-        <h2>Add New Book</h2>
+        <div class="add-book-container">
+        <h2>Add a New Book</h2>
         <form class="add-book-form" id="addBookForm">
 
-            <div class="form-group">
-                <label for="title">Book Title</label><br>
-                <input type="text" id="title"  name="title" required><br><br>
-            </div>
+                <div class="form-group">
+                    <label for="title">Book Title</label><br>
+                    <input type="text" id="title" name="title" required><br><br>
+                </div>
 
-            <div class="form-group">
-                <label for="title">Book IMG</label><br>
-                <input type="file" id="img" name="img" required><br><br>
-            </div>
+                <div class="form-group">
+                    <label for="title">Book IMG</label><br>
+                    <input type="file" id="img" name="img" required><br><br>
+                </div>
 
-            <div class="form-group">
-                <label for="author">Author</label><br>
-                <input type="text" id="author" name="author" required><br><br>
-            </div>
+                <div class="form-group">
+                    <label for="author">Author</label><br>
+                    <input type="text" id="author" name="author" required><br><br>
+                </div>
 
-            <div class="form-group">
-                <label for="description">Description</label><br>
-                <input type="text" id="description" name="description" required><br><br>
-            </div>
+                <div class="form-group">
+                    <label for="description">Description</label><br>
+                    <input type="text" id="description" name="description" required><br><br>
+                </div>
 
-             <div class="form-group">
-                 <label for="category">Category</label><br> 
-                 <input type="text" id="category" name="category" required><br><br>
-            </div>
+                <div class="form-group">
+                    <label for="category">Category</label><br>
+                    <input type="text" id="category" name="category" required><br><br>
+                </div>
 
-            <div class="form-group">
-                <label for="price">Price</label><br>
-                <input type="number" id="price" name="price" required><br><br>
-            </div>
-   
-            <div class="form-group">
-               <label for="Quantity">Quantity</label><br>
-               <input type="number" id="quantity" name="quantity" required><br><br>
-            </div>
-            <input type="submit" class="add-book-btn">
-        </form>
+                <div class="form-group">
+                    <label for="price">Price</label><br>
+                    <input type="number" id="price" name="price" required><br><br>
+                </div>
+
+                <div class="form-group">
+                    <label for="Quantity">Quantity</label><br>
+                    <input type="number" id="quantity" name="quantity" required><br><br>
+                </div>
+                <input type="submit" class="add-book-btn">
+            </form>
+         </form>
         </div>
     </section>
 
     <!--------------------------------Manage Users---------------------------------------->
-    <section class="manage">
+   <section class="manage">
+
+    <div class="user-container">
         <h2>Manage Users</h2>
         <table>
           <thead>
@@ -123,17 +127,18 @@
             </tr>
           </thead>
           <tbody id="usersBody"></tbody>
-        </table>
-    </section>
 
-        <div class="scroldashboard">
+    </div>
+</section>
+
+    <div class="scroldashboard">
         <button>
             <a href="dashboard.html">&#8593</a>
         </button>
     </div>
 
     <!-------------------------------------Copyright year---------------------------------->
-<footer>
+    <footer>
         <span id="year"></span> Readora.All rights reserved.
     </footer>
 
