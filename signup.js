@@ -3,7 +3,6 @@ const signupform = document.getElementById("signup");
 
 signupform.addEventListener("submit", async function (e) {
     e.preventDefault();
-    console.log("clicked");
 
     const username = document.getElementById("username").value;
     const email = document.getElementById("email").value;
